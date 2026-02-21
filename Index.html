@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title> Portfolio Sehla Aulia Mulyana</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body{
+  font-family:'Quicksand',sans-serif;
+  background:#fff0f6;
+  color:#555;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(255,255,255,.75);
+  backdrop-filter:blur(10px);
+  padding:12px 20px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  z-index:999;
+}
+
+nav a{
+  text-decoration:none;
+  color:#ff5fa2;
+  font-weight:600;
+  font-size:14px;
+}
+
+nav a:hover{color:#ff2f8a;}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  padding-top:80px;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 20% 30%, #ffd6e9 0%, transparent 40%),
+    radial-gradient(circle at 80% 20%, #ffc1dd 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, #ffb3d9 0%, transparent 45%),
+    linear-gradient(135deg,#ff9acb,#ffd1e8);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-content{
+  text-align:center;
+  z-index:2;
+  animation:fadeDown 1.5s ease;
+}
+
+.photo-ring{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  border:3px dashed rgba(255,255,255,.8);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:auto;
+  margin-bottom:20px;
+  animation:spin 20s linear infinite;
+}
+
+.profile{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  border:6px solid white;
+  object-fit:cover;
+}
+
+.hero h1{
+  font-family:'Poppins',sans-serif;
+  font-size:32px;
+  color:white;
+}
+
+.hero p{
+  color:white;
+  font-size:14px;
+  opacity:.9;
+}
+
+/* ORNAMEN */
+.ornament{
+  position:absolute;
+  border-radius:50%;
+  background:white;
+  opacity:.35;
+  animation:float 8s ease-in-out infinite;
+}
+.o1{width:120px;height:120px;top:15%;left:10%;}
+.o2{width:80px;height:80px;bottom:20%;right:15%;animation-delay:2s;}
+.o3{width:60px;height:60px;top:60%;left:70%;animation-delay:4s;}
+
+/* SECTION */
+section{
+  padding:90px 20px;
+  text-align:center;
+  scroll-margin-top:90px;
+}
+
+section:target{
+  animation:fadeUp 1.2s ease;
+}
+
+h2{
+  color:#ff5fa2;
+  margin-bottom:15px;
+}
+
+p{
+  max-width:650px;
+  margin:auto;
+  line-height:1.9;
+  font-size:15px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  margin:40px 15px;
+  border-radius:25px;
+  box-shadow:0 15px 30px rgba(255,105,180,.2);
+}
+
+/* SOFT */
+.soft{background:#ffe3f1;}
+
+/* QUOTE */
+.quote{
+  background:linear-gradient(135deg,#ffd1e8,#ffe6f2);
+  font-style:italic;
+  font-size:16px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:15px;
+  margin-top:25px;
+}
+
+.box{
+  background:#ffb6d9;
+  padding:15px;
+  border-radius:15px;
+  color:white;
+  transition:.3s;
+}
+
+.box:hover{
+  transform:translateY(-6px);
+  background:#ff8fc4;
+}
+
+/* CONTACT */
+.contact-btn{
+  margin-top:25px;
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.contact-btn a{
+  padding:12px 25px;
+  background:#ff5fa2;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  transition:.3s;
+}
+
+.contact-btn a:hover{
+  background:#ff2f8a;
+  transform:scale(1.08);
+}
+
+/* FOOTER */
+footer{
+  padding:25px;
+  text-align:center;
+  font-size:13px;
+  color:#888;
+}
+
+/* ANIMASI */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+  100%{transform:translateY(0);}
+}
+@keyframes spin{
+  from{transform:rotate(0);}
+  to{transform:rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#welcome">Welcome</a>
+  <a href="#about">About</a>
+  <a href="#skill">Keahlian</a>
+  <a href="#hobi">Hobi</a>
+  <a href="#harapan">Harapan</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="ornament o1"></div>
+  <div class="ornament o2"></div>
+  <div class="ornament o3"></div>
+
+  <div class="hero-content">
+    <div class="photo-ring">
+      <img src="sehla.jpg" class="profile">
+    </div>
+    <h1>Sehla Aulia Mulyana</h1>
+    <p>Pelajar • Pengamat • Influencer</p>
+  </div>
+</section>
+
+<section id="welcome" class="soft">
+  <h2>Selamat Datang 🌸</h2>
+  <p>
+    Selamat datang di ruang kecil milikku — tempat di mana kata-kata,
+    rasa ingin tahu, dan harapan bertemu dalam satu cerita sederhana.
+  </p>
+</section>
+
+<section id="about" class="card">
+  <h2>About Me</h2>
+  <p>
+    Saya adalah seorang pelajar yang suka mencoba berbagai hal baru dan menciptakan banyak pengalaman yang berharga untuk dikenang.
+  </p>
+</section>
+
+<section id="skill" class="card">
+  <h2>Keahlian</h2>
+  <p>
+    Beberapa kemampuan yang sedang dan terus aku kembangkan
+    sebagai bagian dari proses belajarku.
+  </p>
+
+  <div class="grid">
+    <div class="box">📝 Microsoft Office Word (Membuat proposal)</div>
+    <div class="box">📊 Microsoft Office Excel (Menghitung jumlah rata-rata)</div>
+    <div class="box">📽️ Microsoft Office Power Point (Membuat bahan untuk presentasi)</div></div>
+   
+  </div>
+</section>
+
+<section class="quote">
+  <p>“Ada hal-hal yang hanya bisa dijelaskan oleh kata yang ditulis dengan hati.”</p>
+</section>
+
+<section id="hobi" class="soft">
+  <h2>Hobi & Minat</h2>
+  <div class="grid">
+    <div class="box">📖 Membaca Sastra</div>
+    <div class="box">✍️ Menulis Puisi</div>
+    <div class="box">🎧 Mendengarkan Musik</div>
+    <div class="box"> 🖌️ Menggambar</div>
+  </div>
+</section>
+
+<section id="harapan" class="card">
+  <h2>Harapan</h2>
+  <p>
+    Aku harap bisa menjadi versi terbaik dari diriku sendiri, karena kamu tidak perlu terkenal untuk menjadi hebat, tapi menjadi hebat bisa membuatmu dikenal dan diapresiasi.
+  </p>
+</section>
+
+<section id="contact" class="card">
+  <h2>Hubungi Saya 💌</h2>
+  <p>Jika ingin berbagi cerita atau kesempatan</p>
+  <div class="contact-btn">
+    <a href="https://instagram.com/sehlaaulia" target="_blank">Instagram</a>
+    <a href="mailto:sellaaulia461@gmail.com">Email</a>
+    <a href="https://wa.me/6285722237922">WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 • SEHLA AULIA MULYANA 💗</p>
+</footer>
+
+</body>
+</html>
